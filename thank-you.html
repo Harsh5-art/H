@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Hair Growth Playbook is ready</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#1B2A1E;
+    --card:#2A3D2C;
+    --cream:#F6EFDD;
+    --cream-dim:#CDD4C1;
+    --amber:#D6A94C;
+    --line:rgba(246,239,221,0.12);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--cream); font-family:'Work Sans', sans-serif;
+    min-height:100vh; display:flex; align-items:center; justify-content:center;
+    line-height:1.6; padding:24px;
+  }
+  .serif{font-family:'Fraunces', serif;}
+  .panel{
+    max-width:560px; width:100%; text-align:center;
+    background:var(--card); border:1px solid var(--line); border-radius:20px;
+    padding:56px 40px;
+  }
+  .check{
+    width:56px; height:56px; margin:0 auto 24px; border-radius:50%;
+    background:var(--amber); display:flex; align-items:center; justify-content:center;
+  }
+  .check svg{width:26px; height:26px;}
+  .eyebrow{
+    color:var(--amber); font-size:.78rem; letter-spacing:.16em; text-transform:uppercase;
+    font-weight:600; margin-bottom:14px; display:block;
+  }
+  h1.serif{font-size:clamp(1.7rem, 4vw, 2.3rem); font-weight:500; margin-bottom:16px;}
+  h1.serif em{font-style:italic; color:var(--amber);}
+  p.sub{color:var(--cream-dim); font-size:1rem; max-width:420px; margin:0 auto;}
+  .btn-primary{
+    margin-top:34px; background:var(--amber); color:#1B2A1E; font-weight:700; font-size:1.02rem;
+    padding:16px 34px; border-radius:100px; text-decoration:none; display:inline-flex;
+    align-items:center; gap:10px; transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 10px 26px rgba(214,169,76,.4);}
+  .note{margin-top:22px; font-size:.85rem; color:var(--cream-dim); opacity:.8;}
+  .note a{color:var(--amber); text-decoration:underline;}
+</style>
+</head>
+<body>
+
+<div class="panel">
+  <div class="check">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9.5 18L20 6" stroke="#1B2A1E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+  <span class="eyebrow">Payment received</span>
+  <h1 class="serif">Your <em>Hair Growth Playbook</em><br>is ready to download.</h1>
+  <p class="sub">Thanks for your purchase! Tap the button below to save your PDF — keep it somewhere you'll find it again, like your downloads folder or notes app.</p>
+
+  <a class="btn-primary" href="./hair-growth-playbook.pdf" download>
+    Download your PDF
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v13m0 0l-5-5m5 5l5-5M4 21h16" stroke="#1B2A1E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <p class="note">Trouble with the download? Reach out and we'll send it to you directly.</p>
+</div>
+
+</body>
+</html>
